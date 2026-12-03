@@ -6,6 +6,14 @@ Panel Barcode Tracker. The same list is shown inside the app (version button / s
 MINOR = new feature; PATCH = fix. Every release adds an entry here, bumps `VERSION`, and ships as APK + HTML with the version in the file name.
 Dates are shown where recorded; the earliest versions were reconstructed afterwards and have no date.
 
+## v2.3.0 – 2026-12-03  (build #14)
+
+- EXPERIMENTAL: Sticker Layout designer (hidden tab). Open the version/About window and tap its title 5 times to show or hide the tab.
+- Free editor on a 100 x 50 mm canvas: add text, barcode, logo, frame and line boxes; drag to move, drag the corner to resize; set font size, bold, alignment and auto-shrink.
+- Link boxes to Excel columns with placeholders like {a}, {code}, {unit}, {ru}, {id} (several can be combined in one box).
+- One layout is applied to every sticker (preview, single and bulk print) only when 'Use this layout for all stickers' is ticked; otherwise printing is unchanged.
+- Layouts can be saved to and loaded from a .json template file; the current layout is also kept with the app data.
+
 ## v2.2.0 – 2026-11-18  (build #13)
 
 - Version number and changelog: shown in the app (header button / scanner menu), in every Excel report (new About sheet), in backups, and in the APK's version name.
