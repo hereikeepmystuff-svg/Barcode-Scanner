@@ -6,6 +6,11 @@ Panel Barcode Tracker. The same list is shown inside the app (version button / s
 MINOR = new feature; PATCH = fix. Every release adds an entry here, bumps `VERSION`, and ships as APK + HTML with the version in the file name.
 Dates are shown where recorded; the earliest versions were reconstructed afterwards and have no date.
 
+## v2.3.1 – 2026-12-04  (build #15)
+
+- Page layout: new 'No gap (stickers touch)' option removes the space between stickers on the page.
+- Page layout: page size, custom width/height, page margin and gap are now entered and shown in inches (A4, A3, A5, Letter, Legal names also show inches). Stickers themselves stay 100 x 50 mm, and saved settings carry over.
+
 ## v2.3.0 – 2026-12-03  (build #14)
 
 - EXPERIMENTAL: Sticker Layout designer (hidden tab). Open the version/About window and tap its title 5 times to show or hide the tab.
