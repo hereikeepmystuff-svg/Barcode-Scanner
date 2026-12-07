@@ -6,6 +6,10 @@ Panel Barcode Tracker. The same list is shown inside the app (version button / s
 MINOR = new feature; PATCH = fix. Every release adds an entry here, bumps `VERSION`, and ships as APK + HTML with the version in the file name.
 Dates are shown where recorded; the earliest versions were reconstructed afterwards and have no date.
 
+## v2.3.2 – 2026-12-07  (build #16)
+
+- No gap option: the sticker border now moves to the very edge of each sticker, so neighbouring stickers' borders touch (before, the 1.5 mm border margin inside each sticker still left a white strip between borders).
+
 ## v2.3.1 – 2026-12-04  (build #15)
 
 - Page layout: new 'No gap (stickers touch)' option removes the space between stickers on the page.
