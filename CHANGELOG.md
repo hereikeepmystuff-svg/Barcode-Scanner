@@ -6,6 +6,10 @@ Panel Barcode Tracker. The same list is shown inside the app (version button / s
 MINOR = new feature; PATCH = fix. Every release adds an entry here, bumps `VERSION`, and ships as APK + HTML with the version in the file name.
 Dates are shown where recorded; the earliest versions were reconstructed afterwards and have no date.
 
+## v2.4.1 – 2026-12-08  (build #18)
+
+- Fix: cutting guide marks showed on screen but were missing in PDF / printed output (browsers skip background colours when printing). The marks are now drawn as lines and printing forces exact colours.
+
 ## v2.4.0 – 2026-12-08  (build #17)
 
 - Cutting guide marks: small tick marks are printed in the page margin, outside the stickers, at every sticker edge (top, bottom, left and right) so the sheet can be cut accurately. Tick 'Cutting guide marks in the page margin' in Page type & layout (on by default). Works with and without gaps; marks shrink or are skipped if the page margin is too small, so keep a margin of 4 mm (0.16 in) or more.
