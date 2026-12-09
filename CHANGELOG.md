@@ -6,6 +6,10 @@ Panel Barcode Tracker. The same list is shown inside the app (version button / s
 MINOR = new feature; PATCH = fix. Every release adds an entry here, bumps `VERSION`, and ships as APK + HTML with the version in the file name.
 Dates are shown where recorded; the earliest versions were reconstructed afterwards and have no date.
 
+## v2.5.0 – 2026-12-09  (build #19)
+
+- New 'Sticker border' option (tab 2, Sticker text): untick it to print stickers without the black border around each one. Applies to preview, single and bulk print, and also hides frame boxes in the experimental custom layout. Cutting guide marks and thin cut lines are separate and unaffected.
+
 ## v2.4.1 – 2026-12-08  (build #18)
 
 - Fix: cutting guide marks showed on screen but were missing in PDF / printed output (browsers skip background colours when printing). The marks are now drawn as lines and printing forces exact colours.
